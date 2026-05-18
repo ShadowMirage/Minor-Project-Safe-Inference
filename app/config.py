@@ -9,7 +9,10 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL_PATH = os.path.join(BASE_DIR, "app", "models", "classifier.pkl")
 BASELINE_STATS_PATH = os.path.join(BASE_DIR, "app", "drift", "baseline_stats.json")
 LOG_PATH = os.path.join(BASE_DIR, "logs", "runtime.log")
-DATABASE_PATH = os.path.join(BASE_DIR, "database", "runtime.db")
+DATABASE_PATH = os.environ.get(
+    "SAFEINFERENCE_DATABASE_PATH",
+    os.path.join(BASE_DIR, "database", "runtime.db"),
+)
 DATABASE_URL = f"sqlite:///{DATABASE_PATH}"
 SCHEMA_PATH = os.path.join(BASE_DIR, "app", "db", "schema.sql")
 
@@ -22,6 +25,29 @@ FEATURE_COLUMNS = [
     "InternetService",
     "PaymentMethod",
 ]
+
+NUMERIC_FEATURES = ["tenure", "MonthlyCharges", "TotalCharges"]
+
+CATEGORICAL_ENCODINGS = {
+    "Contract": {
+        "Month-to-month": 0,
+        "One year": 1,
+        "Two year": 2,
+    },
+    "InternetService": {
+        "DSL": 0,
+        "Fiber optic": 1,
+        "No": 2,
+    },
+    "PaymentMethod": {
+        "Bank transfer (automatic)": 0,
+        "Credit card (automatic)": 1,
+        "Electronic check": 2,
+        "Mailed check": 3,
+    },
+}
+
+CATEGORICAL_FEATURES = list(CATEGORICAL_ENCODINGS.keys())
 
 # ── Drift detection ────────────────────────────────────────────────────────────
 DRIFT_MONITORED_FEATURES = ["tenure", "MonthlyCharges", "TotalCharges"]

@@ -2,33 +2,30 @@
 # Full training pipeline — loads CSV, encodes, trains RF, saves .pkl + baseline JSON
 
 import os
+import sys
 import json
 import pandas as pd
 import numpy as np
 import joblib
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import LabelEncoder
 from sklearn.metrics import accuracy_score, classification_report
 
-# ── Paths ──────────────────────────────────────────────────────────────────────
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
+from app.config import (
+    FEATURE_COLUMNS,
+    NUMERIC_FEATURES,
+    CATEGORICAL_FEATURES,
+    CATEGORICAL_ENCODINGS,
+)
+
+# ── Paths ──────────────────────────────────────────────────────────────────────
 CSV_PATH = os.path.join(BASE_DIR, "training", "WA_Fn-UseC_-Telco-Customer-Churn.csv")
 MODEL_SAVE_PATH = os.path.join(BASE_DIR, "app", "models", "classifier.pkl")
 BASELINE_SAVE_PATH = os.path.join(BASE_DIR, "app", "drift", "baseline_stats.json")
-
-FEATURE_COLUMNS = [
-    "tenure",
-    "MonthlyCharges",
-    "TotalCharges",
-    "Contract",
-    "InternetService",
-    "PaymentMethod",
-]
-
-NUMERIC_FEATURES = ["tenure", "MonthlyCharges", "TotalCharges"]
-CATEGORICAL_FEATURES = ["Contract", "InternetService", "PaymentMethod"]
-
 
 def load_and_preprocess(csv_path: str) -> pd.DataFrame:
     df = pd.read_csv(csv_path)
@@ -40,15 +37,18 @@ def load_and_preprocess(csv_path: str) -> pd.DataFrame:
 
     # Fix TotalCharges — coerce errors to NaN, fill with median
     df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
-    df["TotalCharges"].fillna(df["TotalCharges"].median(), inplace=True)
+    df["TotalCharges"] = df["TotalCharges"].fillna(df["TotalCharges"].median())
 
     # Encode target
     df["Churn"] = df["Churn"].map({"Yes": 1, "No": 0})
 
-    # Encode categorical features
-    le = LabelEncoder()
+    # Encode categorical features with the same explicit codes used by the API.
     for col in CATEGORICAL_FEATURES:
-        df[col] = le.fit_transform(df[col].astype(str))
+        encoded = df[col].map(CATEGORICAL_ENCODINGS[col])
+        if encoded.isna().any():
+            unknown = sorted(set(df.loc[encoded.isna(), col].astype(str)))
+            raise ValueError(f"Unknown categories in {col}: {unknown}")
+        df[col] = encoded
 
     return df
 

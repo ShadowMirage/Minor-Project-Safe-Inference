@@ -2,14 +2,15 @@
 # SQLite connection manager — creates engine, session factory, initialises tables
 
 import os
-from datetime import datetime, timezone
 from sqlalchemy import create_engine, text
 from sqlalchemy.orm import sessionmaker, Session
 from app.config import DATABASE_URL, DATABASE_PATH, SCHEMA_PATH
 
 
-# Ensure database directory exists
-os.makedirs(os.path.dirname(DATABASE_PATH), exist_ok=True)
+# Ensure database directory exists when DATABASE_PATH includes one.
+database_dir = os.path.dirname(DATABASE_PATH)
+if database_dir:
+    os.makedirs(database_dir, exist_ok=True)
 
 engine = create_engine(
     DATABASE_URL,
@@ -43,7 +44,7 @@ def get_db():
 
 # ── Insert helpers ─────────────────────────────────────────────────────────────
 
-def insert_prediction(db: Session, data: dict) -> int:
+def insert_prediction(db: Session, data: dict, commit: bool = True) -> int:
     result = db.execute(
         text("""
             INSERT INTO predictions (
@@ -60,11 +61,14 @@ def insert_prediction(db: Session, data: dict) -> int:
         """),
         data,
     )
-    db.commit()
+    if commit:
+        db.commit()
+    else:
+        db.flush()
     return result.lastrowid
 
 
-def insert_drift_event(db: Session, data: dict) -> None:
+def insert_drift_event(db: Session, data: dict, commit: bool = True) -> None:
     db.execute(
         text("""
             INSERT INTO drift_events (timestamp, feature, metric, value, threshold, request_id)
@@ -72,7 +76,10 @@ def insert_drift_event(db: Session, data: dict) -> None:
         """),
         data,
     )
-    db.commit()
+    if commit:
+        db.commit()
+    else:
+        db.flush()
 
 
 def insert_contract_failure(db: Session, data: dict) -> None:

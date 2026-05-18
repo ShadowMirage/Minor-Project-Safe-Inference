@@ -9,13 +9,14 @@ from fastapi import FastAPI, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import RequestValidationError
+from fastapi.encoders import jsonable_encoder
 
 from app.logger import logger
 from app.database import init_db, SessionLocal, insert_contract_failure
 from app.models.model_loader import load_model
 from app.monitor.health_monitor import run_monitor
 from app.routes.prediction_routes import router
-from app.utils.helpers import get_utc_timestamp
+from app.utils.helpers import clean_json_value, get_utc_timestamp
 
 
 # ── Lifespan ───────────────────────────────────────────────────────────────────
@@ -83,7 +84,7 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
         for error in errors:
             field = error["loc"][-1] if error["loc"] else "unknown"
             message = error["msg"]
-            invalid_value = error.get("input", "unknown")
+            invalid_value = clean_json_value(error.get("input", "unknown"))
 
             details.append({
                 "field": str(field),
@@ -96,7 +97,7 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
             insert_contract_failure(db, {
                 "timestamp": timestamp,
                 "field": str(field),
-                "invalid_value": str(invalid_value),
+                "invalid_value": invalid_value,
                 "error_message": message,
             })
     finally:
@@ -104,7 +105,7 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
 
     return JSONResponse(
         status_code=422,
-        content={"error": "INVALID_SCHEMA", "details": details},
+        content=jsonable_encoder({"error": "INVALID_SCHEMA", "details": details}),
     )
 
 

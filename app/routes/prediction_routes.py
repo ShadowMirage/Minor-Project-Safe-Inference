@@ -1,9 +1,8 @@
 # app/routes/prediction_routes.py
 # FastAPI router — /predict, /health, /drift, /stats endpoints
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from datetime import datetime, timezone
 
 from app.contracts.prediction_contract import PredictionContract
 from app.contracts.response_models import PredictionResponse, HealthResponse, StatsResponse
@@ -13,11 +12,9 @@ from app.drift.drift_detector import detect_drift
 from app.monitor.health_monitor import calculate_health_score
 from app.database import (
     get_db, insert_prediction, insert_drift_event, get_stats,
-    count_contract_failures, count_drift_events, count_low_confidence_predictions,
 )
 from app.utils.helpers import get_utc_timestamp, feature_dict_to_array
 from app.logger import logger
-from app.config import HEALTH_WINDOW_MINUTES
 
 router = APIRouter()
 
@@ -54,35 +51,40 @@ def predict(payload: PredictionContract, db: Session = Depends(get_db)):
 
     # ── Database write ─────────────────────────────────────────────────────────
     timestamp = get_utc_timestamp()
-    prediction_id = insert_prediction(db, {
-        "timestamp": timestamp,
-        "tenure": features["tenure"],
-        "monthly_charges": features["MonthlyCharges"],
-        "total_charges": features["TotalCharges"],
-        "contract": features["Contract"],
-        "internet_service": features["InternetService"],
-        "payment_method": features["PaymentMethod"],
-        "raw_prediction": raw_prediction,
-        "confidence": probability,
-        "confidence_level": confidence_level,
-        "final_prediction": str(final_prediction),
-        "drift_detected": int(drift_detected),
-    })
+    try:
+        prediction_id = insert_prediction(db, {
+            "timestamp": timestamp,
+            "tenure": features["tenure"],
+            "monthly_charges": features["MonthlyCharges"],
+            "total_charges": features["TotalCharges"],
+            "contract": features["Contract"],
+            "internet_service": features["InternetService"],
+            "payment_method": features["PaymentMethod"],
+            "raw_prediction": raw_prediction,
+            "confidence": probability,
+            "confidence_level": confidence_level,
+            "final_prediction": str(final_prediction),
+            "drift_detected": int(drift_detected),
+        }, commit=False)
 
-    if drift_detected:
-        for detail in drift_details:
-            insert_drift_event(db, {
-                "timestamp": timestamp,
-                "feature": detail["feature"],
-                "metric": detail["metric"],
-                "value": detail["value"],
-                "threshold": detail["threshold"],
-                "request_id": prediction_id,
-            })
-            logger.warning(
-                f"[DRIFT] feature={detail['feature']} metric={detail['metric']} "
-                f"value={detail['value']} threshold={detail['threshold']}"
-            )
+        if drift_detected:
+            for detail in drift_details:
+                insert_drift_event(db, {
+                    "timestamp": timestamp,
+                    "feature": detail["feature"],
+                    "metric": detail["metric"],
+                    "value": detail["value"],
+                    "threshold": detail["threshold"],
+                    "request_id": prediction_id,
+                }, commit=False)
+                logger.warning(
+                    f"[DRIFT] feature={detail['feature']} metric={detail['metric']} "
+                    f"value={detail['value']} threshold={detail['threshold']}"
+                )
+        db.commit()
+    except Exception:
+        db.rollback()
+        raise
 
     logger.info(
         f"[PREDICT] request_id={prediction_id} confidence={probability:.3f} "

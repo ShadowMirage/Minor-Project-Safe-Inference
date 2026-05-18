@@ -1,4 +1,10 @@
 import pytest
+import os
+import tempfile
+
+TEST_DB_DIR = tempfile.mkdtemp(prefix="safeinference-tests-")
+os.environ["SAFEINFERENCE_DATABASE_PATH"] = os.path.join(TEST_DB_DIR, "runtime_test.db")
+
 from app.database import init_db
 from app.models.model_loader import load_model
 

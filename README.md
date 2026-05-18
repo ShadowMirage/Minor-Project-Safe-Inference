@@ -13,8 +13,11 @@ JECRC University, Jaipur | B.Tech AIML | 2025–26
 pip install -r requirements.txt
 ```
 
-### 2. Download the dataset
-Download `WA_Fn-UseC_-Telco-Customer-Churn.csv` from Kaggle and place it in `training/`.
+### 2. Confirm the dataset
+The Telco Customer Churn dataset is included at:
+```text
+training/WA_Fn-UseC_-Telco-Customer-Churn.csv
+```
 
 ### 3. Train the model
 ```bash
@@ -52,12 +55,12 @@ Dashboard runs at: http://localhost:8501
 curl -X POST http://127.0.0.1:8000/predict \
   -H "Content-Type: application/json" \
   -d '{
-    "tenure": 24,
-    "MonthlyCharges": 55.5,
-    "TotalCharges": 1200.0,
+    "tenure": 28,
+    "MonthlyCharges": 68.0,
+    "TotalCharges": 1904.0,
     "Contract": 0,
-    "InternetService": 1,
-    "PaymentMethod": 2
+    "InternetService": 0,
+    "PaymentMethod": 0
   }'
 ```
 
@@ -65,13 +68,21 @@ curl -X POST http://127.0.0.1:8000/predict \
 ```json
 {
   "prediction": 0,
-  "confidence": 0.87,
+  "confidence": 0.8755,
   "confidence_level": "HIGH",
   "warning": null,
   "drift_detected": false,
   "drift_details": []
 }
 ```
+
+### Categorical feature codes
+
+| Field | Codes |
+|-------|-------|
+| `Contract` | `0=Month-to-month`, `1=One year`, `2=Two year` |
+| `InternetService` | `0=DSL`, `1=Fiber optic`, `2=No` |
+| `PaymentMethod` | `0=Bank transfer (automatic)`, `1=Credit card (automatic)`, `2=Electronic check`, `3=Mailed check` |
 
 ---
 

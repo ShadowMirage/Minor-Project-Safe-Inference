@@ -6,7 +6,12 @@ Usage: python tests/test_live.py
 """
 
 import sys
+import os
 import httpx
+import pytest
+
+if "pytest" in os.path.basename(sys.argv[0]) and os.environ.get("RUN_LIVE_TESTS") != "1":
+    pytest.skip("live API tests require RUN_LIVE_TESTS=1", allow_module_level=True)
 
 BASE = "http://127.0.0.1:8000"
 PASS = "\033[92m  PASS\033[0m"

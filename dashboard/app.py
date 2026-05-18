@@ -2,16 +2,26 @@
 # Streamlit monitoring dashboard — reads directly from SQLite
 
 import os
+import sys
 import time
-import sqlite3
 import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
-import seaborn as sns
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
+from app.database import (
+    SessionLocal,
+    get_recent_predictions,
+    get_recent_drift_events,
+    get_recent_health_log,
+    get_recent_contract_failures,
+    get_stats,
+)
 
 # ── Config ─────────────────────────────────────────────────────────────────────
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB_PATH = os.path.join(BASE_DIR, "database", "runtime.db")
 REFRESH_INTERVAL = 10  # seconds
 
 st.set_page_config(
@@ -21,88 +31,56 @@ st.set_page_config(
 )
 
 
-def get_connection():
-    return sqlite3.connect(DB_PATH)
+def query_database(query_fn):
+    db = SessionLocal()
+    try:
+        return query_fn(db)
+    except Exception as exc:
+        st.error(f"Database query failed: {exc}")
+        return None
+    finally:
+        db.close()
 
 
 def load_predictions(limit=100):
-    try:
-        conn = get_connection()
-        df = pd.read_sql_query(
-            f"""SELECT timestamp, confidence, confidence_level,
-                final_prediction, drift_detected
-                FROM predictions ORDER BY id DESC LIMIT {limit}""",
-            conn,
-        )
-        conn.close()
-        return df
-    except Exception:
+    rows = query_database(lambda db: get_recent_predictions(db, limit))
+    if rows is None:
         return pd.DataFrame()
+    return pd.DataFrame(rows)
 
 
 def load_drift_events(limit=50):
-    try:
-        conn = get_connection()
-        df = pd.read_sql_query(
-            f"""SELECT timestamp, feature, metric, value, threshold
-                FROM drift_events ORDER BY id DESC LIMIT {limit}""",
-            conn,
-        )
-        conn.close()
-        return df
-    except Exception:
+    rows = query_database(lambda db: get_recent_drift_events(db, limit))
+    if rows is None:
         return pd.DataFrame()
+    return pd.DataFrame(rows)
 
 
 def load_health_log(limit=200):
-    try:
-        conn = get_connection()
-        df = pd.read_sql_query(
-            f"""SELECT timestamp, health_score, status
-                FROM health_log ORDER BY id DESC LIMIT {limit}""",
-            conn,
-        )
-        conn.close()
-        return df
-    except Exception:
+    rows = query_database(lambda db: get_recent_health_log(db, limit))
+    if rows is None:
         return pd.DataFrame()
+    return pd.DataFrame(rows)
 
 
 def load_contract_failures(limit=50):
-    try:
-        conn = get_connection()
-        df = pd.read_sql_query(
-            f"""SELECT timestamp, field, error_message
-                FROM contract_failures ORDER BY id DESC LIMIT {limit}""",
-            conn,
-        )
-        conn.close()
-        return df
-    except Exception:
+    rows = query_database(lambda db: get_recent_contract_failures(db, limit))
+    if rows is None:
         return pd.DataFrame()
+    return pd.DataFrame(rows)
 
 
 def load_stats():
-    try:
-        conn = get_connection()
-        cur = conn.cursor()
-        total = cur.execute("SELECT COUNT(*) FROM predictions").fetchone()[0]
-        low = cur.execute(
-            "SELECT COUNT(*) FROM predictions WHERE confidence_level='LOW'"
-        ).fetchone()[0]
-        drifts = cur.execute("SELECT COUNT(*) FROM drift_events").fetchone()[0]
-        failures = cur.execute("SELECT COUNT(*) FROM contract_failures").fetchone()[0]
-        avg = cur.execute("SELECT AVG(confidence) FROM predictions").fetchone()[0] or 0.0
-        conn.close()
+    data = query_database(get_stats)
+    if data is not None:
         return {
-            "total": total,
-            "low_pct": round(low / total * 100, 1) if total > 0 else 0.0,
-            "drifts": drifts,
-            "failures": failures,
-            "avg_conf": round(avg, 3),
+            "total": data["total_predictions"],
+            "low_pct": data["low_confidence_pct"],
+            "drifts": data["drift_event_count"],
+            "failures": data["contract_failure_count"],
+            "avg_conf": data["avg_confidence"],
         }
-    except Exception:
-        return {"total": 0, "low_pct": 0, "drifts": 0, "failures": 0, "avg_conf": 0}
+    return {"total": 0, "low_pct": 0, "drifts": 0, "failures": 0, "avg_conf": 0}
 
 
 # ── Layout ─────────────────────────────────────────────────────────────────────
