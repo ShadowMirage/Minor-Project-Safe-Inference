@@ -474,3 +474,549 @@
 2026-05-17 13:40:28 | INFO     | app.main:log_requests:66 | [REQUEST] GET /drift status=200 duration=1.2ms
 2026-05-17 13:40:28 | INFO     | app.main:log_requests:66 | [REQUEST] GET /drift status=200 duration=1.22ms
 2026-05-17 13:40:28 | INFO     | app.main:log_requests:66 | [REQUEST] GET /drift status=200 duration=0.98ms
+2026-05-18 09:50:47 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 09:50:47 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET / status=200 duration=0.51ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=1 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=36.7ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=2 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=30.83ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=3 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.23ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=4 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.23ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=5 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=29.06ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=6 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.06ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=27.6269 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.639672 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=0.0 threshold=0.05
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2710.4316 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.718158 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=7 confidence=0.811 level=MEDIUM drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.67ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=8 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.35ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.22ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.19ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.19ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=TotalCharges value=10.0
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.13ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value={'MonthlyCharges': 55.5, 'TotalCharges': 1200.0, 'Contract': 0, 'InternetService': 1, 'PaymentMethod': 2}
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.1ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=MonthlyCharges value=0.0
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.61ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=Contract value=5
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.14ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value={}
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=MonthlyCharges value={}
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=TotalCharges value={}
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=Contract value={}
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=InternetService value={}
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=PaymentMethod value={}
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=3.09ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=9 confidence=0.661 level=MEDIUM drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.77ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=10 confidence=0.661 level=MEDIUM drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.99ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.01ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.96ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.85ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.81ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.85ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.97ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.87ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.76ms
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 09:50:47 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 09:50:47 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=11 confidence=0.621 level=LOW drift=True
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.93ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.9ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.86ms
+2026-05-18 09:50:47 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.15ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.87ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.14ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.14ms
+2026-05-18 09:50:47 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.04ms
+2026-05-18 09:51:02 | INFO     | app.main:lifespan:26 | [STARTUP] Initialising database...
+2026-05-18 09:51:02 | INFO     | app.main:lifespan:29 | [STARTUP] Loading ML model...
+2026-05-18 09:51:02 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 09:51:02 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 09:51:02 | INFO     | app.main:lifespan:32 | [STARTUP] Starting health monitor daemon...
+2026-05-18 09:51:02 | INFO     | app.main:lifespan:35 | [STARTUP] SafeInference API ready.
+2026-05-18 09:51:02 | INFO     | app.monitor.health_monitor:run_monitor:76 | [HEALTH MONITOR] Started — polling every 30s
+2026-05-18 09:51:32 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 09:52:02 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 09:52:25 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.536
+2026-05-18 09:52:25 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=34 confidence=0.536 level=LOW drift=False
+2026-05-18 09:52:25 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=34.28ms
+2026-05-18 09:52:32 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=98 status=HEALTHY
+2026-05-18 09:52:57 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=-5
+2026-05-18 09:52:57 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=2.02ms
+2026-05-18 09:53:02 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=93 status=HEALTHY
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 09:53:04 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 09:53:04 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=35 confidence=0.868 level=HIGH drift=True
+2026-05-18 09:53:04 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=30.54ms
+2026-05-18 09:53:32 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:54:02 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:54:32 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:55:02 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:55:32 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:56:02 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:56:32 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:57:02 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:57:32 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:58:02 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:58:32 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 09:58:59 | INFO     | app.main:lifespan:39 | [SHUTDOWN] SafeInference API shutting down.
+2026-05-18 10:00:33 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 10:00:33 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET / status=200 duration=0.52ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=1 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=35.99ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=2 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.4ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=3 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.87ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=4 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.72ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=5 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.66ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=6 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=31.72ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=27.6269 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.639672 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=0.0 threshold=0.05
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2710.4316 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.718158 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=7 confidence=0.811 level=MEDIUM drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=32.11ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=8 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=35.89ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=3.33ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=2.13ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.26ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=TotalCharges value=10.0
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.21ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value={'MonthlyCharges': 55.5, 'TotalCharges': 1200.0, 'Contract': 0, 'InternetService': 1, 'PaymentMethod': 2}
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.09ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=MonthlyCharges value=0.0
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.21ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=Contract value=5
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=0.95ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value={}
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=MonthlyCharges value={}
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=TotalCharges value={}
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=Contract value={}
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=InternetService value={}
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=PaymentMethod value={}
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=3.7ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=9 confidence=0.661 level=MEDIUM drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=32.49ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=10 confidence=0.661 level=MEDIUM drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=33.59ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.11ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.87ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.75ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.81ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.16ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=1.06ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.89ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.92ms
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 10:00:33 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 10:00:33 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=11 confidence=0.621 level=LOW drift=True
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=32.49ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.85ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.78ms
+2026-05-18 10:00:33 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.02ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.9ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.32ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.27ms
+2026-05-18 10:00:33 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.11ms
+2026-05-18 10:01:04 | INFO     | app.main:lifespan:26 | [STARTUP] Initialising database...
+2026-05-18 10:01:04 | INFO     | app.main:lifespan:29 | [STARTUP] Loading ML model...
+2026-05-18 10:01:04 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 10:01:05 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 10:01:05 | INFO     | app.main:lifespan:32 | [STARTUP] Starting health monitor daemon...
+2026-05-18 10:01:05 | INFO     | app.main:lifespan:35 | [STARTUP] SafeInference API ready.
+2026-05-18 10:01:05 | INFO     | app.monitor.health_monitor:run_monitor:76 | [HEALTH MONITOR] Started — polling every 30s
+2026-05-18 10:01:16 | INFO     | app.main:log_requests:67 | [REQUEST] GET / status=200 duration=1.25ms
+2026-05-18 10:01:16 | INFO     | app.main:log_requests:67 | [REQUEST] GET /favicon.ico status=404 duration=0.35ms
+2026-05-18 10:01:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 10:01:50 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=36 confidence=0.876 level=HIGH drift=False
+2026-05-18 10:01:50 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=35.39ms
+2026-05-18 10:02:04 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=-5
+2026-05-18 10:02:04 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=2.07ms
+2026-05-18 10:02:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=61 status=DEGRADED
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 10:02:26 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 10:02:26 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=37 confidence=0.868 level=HIGH drift=True
+2026-05-18 10:02:26 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=35.19ms
+2026-05-18 10:02:35 | CRITICAL | app.monitor.health_monitor:run_monitor:86 | [HEALTH] CRITICAL score=36 status=CRITICAL
+2026-05-18 10:02:41 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.36ms
+2026-05-18 10:02:49 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=1.45ms
+2026-05-18 10:02:55 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.8ms
+2026-05-18 10:03:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:03:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:04:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:04:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:05:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:05:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:06:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:06:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:07:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:07:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:08:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:08:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:09:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:09:35 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:10:05 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:11:38 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=68 status=DEGRADED
+2026-05-18 10:12:29 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:30:46 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:48:12 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:48:46 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:49:20 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:53:55 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:54:25 | ERROR    | app.monitor.health_monitor:run_monitor:92 | [HEALTH MONITOR] Error: (sqlite3.OperationalError) disk I/O error
+[SQL: SELECT COUNT(*) FROM contract_failures WHERE timestamp >= strftime('%Y-%m-%dT%H:%M:%SZ', 'now', ?)]
+[parameters: ('-10 minutes',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-18 10:54:35 | INFO     | app.main:lifespan:39 | [SHUTDOWN] SafeInference API shutting down.
+2026-05-18 10:54:38 | INFO     | app.main:lifespan:26 | [STARTUP] Initialising database...
+2026-05-18 10:54:38 | INFO     | app.main:lifespan:29 | [STARTUP] Loading ML model...
+2026-05-18 10:54:38 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 10:54:38 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 10:54:38 | INFO     | app.main:lifespan:32 | [STARTUP] Starting health monitor daemon...
+2026-05-18 10:54:38 | INFO     | app.main:lifespan:35 | [STARTUP] SafeInference API ready.
+2026-05-18 10:54:38 | INFO     | app.monitor.health_monitor:run_monitor:76 | [HEALTH MONITOR] Started — polling every 30s
+2026-05-18 10:55:08 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:55:19 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=1.73ms
+2026-05-18 10:55:38 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:56:08 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:56:20 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.58ms
+2026-05-18 10:56:37 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=1 confidence=0.876 level=HIGH drift=False
+2026-05-18 10:56:37 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=34.69ms
+2026-05-18 10:56:38 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 10:56:49 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=-5
+2026-05-18 10:56:49 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=2.22ms
+2026-05-18 10:56:59 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.536
+2026-05-18 10:56:59 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=2 confidence=0.536 level=LOW drift=False
+2026-05-18 10:56:59 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=34.16ms
+2026-05-18 10:57:08 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=93 status=HEALTHY
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 10:57:16 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 10:57:16 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=3 confidence=0.868 level=HIGH drift=True
+2026-05-18 10:57:16 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=32.84ms
+2026-05-18 10:57:28 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.42ms
+2026-05-18 10:57:38 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 10:57:41 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=1.4ms
+2026-05-18 10:58:08 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 10:58:38 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 10:59:08 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 10:59:38 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 11:00:08 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 11:00:38 | WARNING  | app.monitor.health_monitor:run_monitor:88 | [HEALTH] DEGRADED score=66 status=DEGRADED
+2026-05-18 11:00:49 | INFO     | app.main:lifespan:39 | [SHUTDOWN] SafeInference API shutting down.
+2026-05-18 12:13:20 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 12:13:20 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 12:13:20 | INFO     | app.main:log_requests:67 | [REQUEST] GET / status=200 duration=0.52ms
+2026-05-18 12:13:20 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:20 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:20 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:20 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:20 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:20 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=1 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:20 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=41.67ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=2 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=36.98ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=3 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=35.76ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=4 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=38.12ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=5 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=37.61ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=6 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=37.4ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=27.6269 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.639672 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=0.0 threshold=0.05
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2710.4316 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.718158 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=7 confidence=0.811 level=MEDIUM drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=39.45ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=8 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=37.21ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=2.07ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=2.05ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.85ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=TotalCharges value=10.0
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.97ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value={'MonthlyCharges': 55.5, 'TotalCharges': 1200.0, 'Contract': 0, 'InternetService': 1, 'PaymentMethod': 2}
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.87ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=MonthlyCharges value=0.0
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.89ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=Contract value=5
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.84ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value={}
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=MonthlyCharges value={}
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=TotalCharges value={}
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=Contract value={}
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=InternetService value={}
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=PaymentMethod value={}
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=7.44ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=9 confidence=0.661 level=MEDIUM drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=40.72ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=32.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=kl_divergence value=0.878338 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=ks_test value=8e-06 threshold=0.05
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=134.1357 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=kl_divergence value=9.775929 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=ks_test value=0.0 threshold=0.05
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=2090.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.427253 threshold=0.1
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=ks_test value=0.003383 threshold=0.05
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=10 confidence=0.661 level=MEDIUM drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=40.58ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=1.04ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.93ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.8ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.81ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /health status=200 duration=0.87ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.94ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.94ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.85ms
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:43 | [CONFIDENCE GUARD] LOW conf=0.621
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=tenure metric=mean_shift value=8.3731 threshold=4.8849
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=MonthlyCharges metric=mean_shift value=9.3643 threshold=6.01786
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=mean_shift value=1089.5684 threshold=452.29096
+2026-05-18 12:13:21 | WARNING  | app.routes.prediction_routes:predict:80 | [DRIFT] feature=TotalCharges metric=kl_divergence value=0.116057 threshold=0.1
+2026-05-18 12:13:21 | INFO     | app.routes.prediction_routes:predict:89 | [PREDICT] request_id=11 confidence=0.621 level=LOW drift=True
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=200 duration=37.56ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.91ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.83ms
+2026-05-18 12:13:21 | WARNING  | app.main:validation_exception_handler:95 | [CONTRACT FAIL] field=tenure value=99
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] POST /predict status=422 duration=1.91ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /stats status=200 duration=0.96ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.19ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.19ms
+2026-05-18 12:13:21 | INFO     | app.main:log_requests:67 | [REQUEST] GET /drift status=200 duration=1.07ms
+2026-05-18 12:22:29 | INFO     | app.main:lifespan:26 | [STARTUP] Initialising database...
+2026-05-18 12:22:29 | INFO     | app.main:lifespan:29 | [STARTUP] Loading ML model...
+2026-05-18 12:22:29 | INFO     | app.models.model_loader:load_model:14 | [MODEL] Loading model from /Users/tony/Minor Project Safe Inference/app/models/classifier.pkl
+2026-05-18 12:22:29 | INFO     | app.models.model_loader:load_model:16 | [MODEL] Model loaded successfully
+2026-05-18 12:22:29 | INFO     | app.main:lifespan:32 | [STARTUP] Starting health monitor daemon...
+2026-05-18 12:22:29 | INFO     | app.main:lifespan:35 | [STARTUP] SafeInference API ready.
+2026-05-18 12:22:29 | INFO     | app.monitor.health_monitor:run_monitor:76 | [HEALTH MONITOR] Started — polling every 30s
+2026-05-18 12:22:59 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 12:23:29 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 12:23:59 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 12:24:29 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 12:41:28 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 12:59:27 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 13:15:00 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 13:30:49 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 13:45:57 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:00:28 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:00:58 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:01:28 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:01:58 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:02:28 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:02:58 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:03:28 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:03:58 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:04:28 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:04:58 | INFO     | app.monitor.health_monitor:run_monitor:90 | [HEALTH] score=100 status=HEALTHY
+2026-05-18 14:04:59 | INFO     | app.main:lifespan:39 | [SHUTDOWN] SafeInference API shutting down.
